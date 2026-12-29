@@ -109,12 +109,12 @@ To generate a nuget package with stubs, follow these steps:
 mkdir runtimes\win-x86\native
 mkdir runtimes\win-x64\native
 mkdir runtimes\linux-x64\native
-mkdir runtimes\osx-x64\native
+mkdir runtimes\osx-arm64\native
 
 echo "dummy" > runtimes\win-x64\native\ziti4dotnet.dll
 echo "dummy" > runtimes\win-x86\native\ziti4dotnet.dll
 echo "dummy" > runtimes\linux-x64\native\libziti4dotnet.so
-echo "dummy" > runtimes\osx-x64\native\libziti4dotnet.dylib
+echo "dummy" > runtimes\osx-arm64\native\libziti4dotnet.dylib
 ```
 
 ### Windows Only
@@ -152,7 +152,7 @@ cmake -S . -B build/macos
 cmake --build build/macos --config Release
 
 #move/copy the resultant libziti4dotnet.dylib to 
-#  runtimes\osx-x64\native\libziti4dotnet.dylib
+#  runtimes\osx-arm64\native\libziti4dotnet.dylib
 ```
 
 ### Linux

@@ -13,6 +13,10 @@ auto-generated, monotonic build number, not a SemVer patch.
 - Release versioning now bumps `MINOR` for backward-compatible API additions and `MAJOR` for breaking changes
   (the version was previously pinned at `1.0`). The trailing datecode build number is unchanged.
 
+### Removed
+- Intel Mac (`osx-x64`) support. `OpenZiti.NET.native` no longer contains an `osx-x64` library. Apple silicon
+  (`osx-arm64`) is unchanged.
+
 ## [1.0.26202.40124] - 2026-07-21
 
 ### Changed

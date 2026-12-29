@@ -32,13 +32,6 @@
       "generator": "Ninja"
     },
     {
-      "name": "macOS-x64",
-      "inherits": [
-        "common-settings",
-        "common-unix"
-      ]
-    },
-    {
       "name": "macOS-arm64",
       "inherits": [
         "common-settings",

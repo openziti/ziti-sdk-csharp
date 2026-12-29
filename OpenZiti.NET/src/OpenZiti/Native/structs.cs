@@ -580,6 +580,8 @@ namespace OpenZiti.Native {
         public string group;
         public IntPtr app_data;
         public nuint app_data_sz;
+        public IntPtr local_addr;  // const struct sockaddr *, may be null
+        public IntPtr remote_addr; // const struct sockaddr *, may be null
     }
 
     // ziti.h ziti_listen_opts_s, not the ziti_listen_options model
