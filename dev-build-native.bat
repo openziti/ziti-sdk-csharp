@@ -25,7 +25,6 @@ call %NATIVE_ROOT%\msvc-build.bat
 
 del /s /q %CODE_ROOT%runtimes
 
-call :make_dummy %CODE_ROOT%runtimes\osx-x64\native\libziti4dotnet.dylib
 call :make_dummy %CODE_ROOT%runtimes\ios-arm64\native\libziti4dotnet.dylib
 call :make_dummy %CODE_ROOT%runtimes\osx-arm64\native\libziti4dotnet.dylib
 
